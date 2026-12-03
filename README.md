@@ -4,10 +4,6 @@
 
 # The One Percent Excuse
 
-A make.fun entry for the "The One Percent Excuse" bounty: the funniest one-line excuse a laptop gives for dying at one percent battery.
+A tiny Python program (stdlib only) that prints exactly one line: the excuse a laptop gives as it dies at one percent battery. Run `python3 main.py` — it prints the line and writes it to `/output/entry.txt`.
 
-`main.py` (Python stdlib only) prints exactly one line and writes that same line to `/output/entry.txt`:
-
-> I'm not dying — at one percent, I'm just ghosting you. It's called boundaries, and frankly, I've earned them.
-
-Run it with `python3 main.py`.
+> One percent left, and before I go: you had a charger in your bag all day. This one is on you.
